@@ -18,7 +18,7 @@ My method instead, patches on the fly the bios line only when the game is recogn
 - Wire lengths aren't an issue any more;
 - The *ino sketch can be uploaded to the Arduino without any need for an ICSP programmer and fuses (It works as is even with the bootloader!)
 
-I'm just a hobbyist programmer, so please forgive any coding mistakes, syntax errors, or other issues. Code is written using Arduino IDE and port manipulation for better speed! The main project based on the ch32v003 can be found HERE(https://github.com/Crx91/PsNee_Aio).
+I'm just a hobbyist programmer, so please forgive any coding mistakes, syntax errors, or other issues. Code is written using Arduino IDE and port manipulation for better speed! The main project based on the ch32v003 can be found [HERE](https://github.com/Crx91/PsNee_Aio).
 
 Spported consoles:
 - ALL Japanese consoles with JAP BIOS! (SCPH-1000,3000,5000,7000,7500,9000 or SCPH-100)
@@ -31,6 +31,8 @@ Prerequisites:
 
 - Arduino IDE
 - Any Arduino board with Atmega328p MCU
+
+## [GO TO PROGRAMMING TUTORIAL](https://github.com/Crx91/PsNee_Jap_Unlocker/wiki/1.-Programming-the-Arduino-%5BEasy-route%5D)
 
 Thanks to:
 ramapcsx2, kalymos, SpenceKonde, oldcrow, mayumi, arduino community, ch32fun community and lots of people that can't remember now.
